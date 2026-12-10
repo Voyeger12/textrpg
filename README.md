@@ -15,11 +15,7 @@ python rpg.py
 
 ### Musik, Klicksound und Hintergrund
 
-Im aktuellen Checkout liegen die Mediendateien im Repository-Stamm. Das Programm sucht sie unter `assets/`. Für Ton und Hintergrund vor dem Start Kopien dieser Dateien in `assets/` ablegen.
-
-- `Tanz der Ruinen.mp3`
-- `mouse-click.mp3`
-- `paper_bg.png`
+Hintergrundmusik, Klicksound und Papierhintergrund liegen in [`assets/`](assets/) und werden beim Start automatisch geladen.
 
 ## Prüfen
 
